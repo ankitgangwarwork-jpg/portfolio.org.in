@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ankit Gangwar — Portfolio</title>
+  <meta name="description" content="Ankit Gangwar — MCA Student, Web Developer, Educator from Bareilly. Portfolio showcasing projects, skills and certifications."/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Cabinet+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="portfolio.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d0d14'/><text y='72' x='50' text-anchor='middle' font-size='60' font-family='serif' font-weight='bold' fill='%23e8c170'>A</text></svg>"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-letter">A</span>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <span class="loader-text">Loading Portfolio...</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span class="logo-a">A</span>
+    <span class="logo-name">nkit Gangwar</span>
+  </div>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero" class="nav-link">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#certificates" class="nav-link">Certs</a></li>
+    <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="grid-lines"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-text="Ankit">Ankit</span>
+        <span class="name-line accent" data-text="Gangwar">Gangwar</span>
+      </h1>
+      <p class="hero-tagline">MCA Student &nbsp;·&nbsp; Web Developer &nbsp;·&nbsp; Educator</p>
+      <p class="hero-desc">Building clean, responsive, and intelligent digital experiences. Passionate about the intersection of education and technology.</p>
+      <div class="hero-btns">
+        <a href="https://www.linkedin.com/in/ankit-gangwar-969457295" target="_blank" class="btn-primary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/ankitgangwarwork-jpg" target="_blank" class="btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+        <a href="resume.pdf.docx" target="_blank" class="btn-ghost"><i class="fas fa-file-alt"></i> Resume</a>
+        <a href="mailto:ankitgangwarwork@gmail.com" class="btn-ghost"><i class="fas fa-envelope"></i> Email</a>
+        <a href="https://wa.me/+919520395970" target="_blank" class="btn-ghost btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="profile-container">
+        <div class="profile-glow"></div>
+        <div class="profile-ring ring1"></div>
+        <div class="profile-ring ring2"></div>
+        <img src="profile.jpeg" alt="Ankit Gangwar" class="profile-img"/>
+        <div class="profile-tag tag1"><i class="fas fa-code"></i> Web Dev</div>
+        <div class="profile-tag tag2"><i class="fas fa-graduation-cap"></i> MCA</div>
+        <div class="profile-tag tag3"><i class="fas fa-robot"></i> AI Learner</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-tag">Who I Am</span>
+    <h2 class="section-title">About <em>Me</em></h2>
+  </div>
+  <div class="about-grid reveal">
+    <div class="about-text">
+      <p>I am <strong>Ankit Gangwar</strong>, an enthusiastic MCA student and aspiring Web Developer at Invertis University, Bareilly.</p>
+      <p>I specialize in creating clean, responsive, and interactive websites. With a strong foundation in HTML, CSS, JavaScript, PHP, and MySQL, I continuously work to enhance my skills and stay updated with the latest technologies.</p>
+      <p>I believe in hard work, consistency, and continuous learning — and I bring that energy into every project I build.</p>
+      <div class="skills-grid">
+        <div class="skill-chip"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="skill-chip"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-chip"><i class="fab fa-php"></i> PHP</div>
+        <div class="skill-chip"><i class="fas fa-database"></i> MySQL</div>
+        <div class="skill-chip"><i class="fab fa-git-alt"></i> Git</div>
+      </div>
+    </div>
+    <div class="about-stats">
+      <div class="stat-box">
+        <span class="stat-num" data-target="4">0</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="4">0</span>
+        <span class="stat-label">Certificates</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="5">0</span>
+        <span class="stat-label">Technologies</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="2">0</span>
+        <span class="stat-label">Universities</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-header reveal">
+    <span class="section-tag">Academic Journey</span>
+    <h2 class="section-title">Education</h2>
+  </div>
+  <div class="timeline">
+
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-year">2025 – 2027</div>
+        <h3>Master of Computer Applications <span class="tl-status ongoing">Pursuing</span></h3>
+        <p><a href="https://www.invertis.org" target="_blank" class="tl-link"><i class="fas fa-map-marker-alt"></i> Invertis University, Bareilly</a></p>
+        <div class="tl-tags"><span>MCA</span><span>Web Development</span><span>AI/ML</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-year">2021 – 2025</div>
+        <h3>B.Sc. B.Ed. (Integrated) <span class="tl-status done">Completed</span></h3>
+        <p><a href="https://www.invertis.org" target="_blank" class="tl-link"><i class="fas fa-map-marker-alt"></i> Invertis University, Bareilly</a></p>
+        <div class="tl-tags"><span>B.Sc.</span><span>B.Ed.</span><span>Teaching</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-year">2021 &nbsp;·&nbsp; 65%</div>
+        <h3>Intermediate (12th) <span class="tl-status done">Completed</span></h3>
+        <p><a href="https://maps.google.com/?q=Bishop+Mondel+Inter+College+Bareilly" target="_blank" class="tl-link"><i class="fas fa-map-marker-alt"></i> Bishop Mondel Inter College, Bareilly</a></p>
+        <div class="tl-tags"><span>Science</span><span>UP Board</span></div>
+      </div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-year">2019 &nbsp;·&nbsp; 75%</div>
+        <h3>High School (10th) <span class="tl-status done">Completed</span></h3>
+        <p><a href="https://maps.google.com/?q=Reena+Model+Inter+College+Bareilly" target="_blank" class="tl-link"><i class="fas fa-map-marker-alt"></i> Reena Model Inter College, Bareilly</a></p>
+        <div class="tl-tags"><span>UP Board</span><span>75%</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-tag">My Work</span>
+    <h2 class="section-title">Projects</h2>
+  </div>
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <div class="project-num">01</div>
+      <div class="project-icon"><i class="fas fa-user-circle"></i></div>
+      <h3>Personal Portfolio Website</h3>
+      <p>A responsive, modern portfolio website built with HTML, CSS, and JavaScript — showcasing skills, projects, and education.</p>
+      <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a href="https://ankitgangwarportfolio.great-site.net" target="_blank" class="project-link">View Live <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-num">02</div>
+      <div class="project-icon"><i class="fas fa-lock"></i></div>
+      <h3>User Authentication System</h3>
+      <p>A secure login and registration system using PHP and MySQL with session management and form validation.</p>
+      <div class="project-tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+      <a href="https://github.com/ankitgangwarwork-jpg" target="_blank" class="project-link">View Code <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-num">03</div>
+      <div class="project-icon"><i class="fas fa-robot"></i></div>
+      <h3>NexMind AI Chat Tool</h3>
+      <p>An AI-powered chat interface built in HTML/CSS/JS connecting to the Anthropic API with markdown rendering and chat history.</p>
+      <div class="project-tags"><span>JavaScript</span><span>API</span><span>AI</span></div>
+      <a href="https://github.com/ankitgangwarwork-jpg" target="_blank" class="project-link">View Code <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="section-header reveal">
+    <span class="section-tag">Achievements</span>
+    <h2 class="section-title">Certificates</h2>
+  </div>
+  <div class="cert-grid">
+
+    <div class="cert-card reveal">
+      <div class="cert-glow"></div>
+      <i class="fab fa-linkedin cert-icon"></i>
+      <div class="cert-info">
+        <h4>HTML / CSS / JavaScript</h4>
+        <span>LinkedIn Learning</span>
+      </div>
+      <a href="linkedl.jpeg" target="_blank" class="cert-view">View <i class="fas fa-external-link-alt"></i></a>
+    </div>
+
+    <div class="cert-card reveal">
+      <div class="cert-glow"></div>
+      <i class="fas fa-infinity cert-icon"></i>
+      <div class="cert-info">
+        <h4>Tejas 2.0</h4>
+        <span>Infinity Learn</span>
+      </div>
+      <a href="tejas.jpeg" target="_blank" class="cert-view">View <i class="fas fa-external-link-alt"></i></a>
+    </div>
+
+    <div class="cert-card reveal">
+      <div class="cert-glow"></div>
+      <i class="fas fa-brain cert-icon"></i>
+      <div class="cert-info">
+        <h4>LLM for Young Developers</h4>
+        <span>INDIAai · Meta · Nasscom</span>
+      </div>
+      <a href="llm.jpeg" target="_blank" class="cert-view">View <i class="fas fa-external-link-alt"></i></a>
+    </div>
+
+    <div class="cert-card reveal">
+      <div class="cert-glow"></div>
+      <i class="fas fa-robot cert-icon"></i>
+      <div class="cert-info">
+        <h4>Getting Started with AI</h4>
+        <span>IBM SkillsBuild</span>
+      </div>
+      <a href="ibm.jpeg" target="_blank" class="cert-view">View <i class="fas fa-external-link-alt"></i></a>
+    </div>
+
+    <div class="cert-card reveal">
+      <div class="cert-glow"></div>
+      <i class="fab fa-microsoft cert-icon"></i>
+      <div class="cert-info">
+        <h4>Microsoft Office Workshop</h4>
+        <span>Invertis University</span>
+      </div>
+      <a href="microsoft.jpeg" target="_blank" class="cert-view">View <i class="fas fa-external-link-alt"></i></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Contact <em>Me</em></h2>
+  </div>
+  <div class="contact-wrap reveal">
+    <div class="contact-left">
+      <p>Open to freelance projects, collaborations, and full-time opportunities. Let's build something amazing together!</p>
+      <div class="contact-links">
+        <a href="mailto:ankitgangwarwork@gmail.com" class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>ankitgangwarwork@gmail.com</span>
+        </a>
+        <a href="https://wa.me/+919520395970" target="_blank" class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <span>+91 9520395970</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ankit-gangwar-969457295" target="_blank" class="contact-item">
+          <i class="fab fa-linkedin"></i>
+          <span>linkedin.com/in/ankit-gangwar</span>
+        </a>
+      </div>
+    </div>
+    <div class="contact-right">
+      <a href="mailto:ankitgangwarwork@gmail.com" class="hire-btn">
+        <span>Hire Me</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <!-- <div class="footer-inner">
+    <div class="footer-logo">
+      <span class="logo-a">A</span>
+      <span>ankit Gangwar</span>
+    </div>
+    <p class="footer-copy">© 2026 Ankit Gangwar · All Rights Reserved</p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ankit-gangwar-969457295" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/ankitgangwarwork-jpg" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:ankitgangwarwork@gmail.com"><i class="fas fa-envelope"></i></a> -->
+    </div>
+  </div>
+  <section id="contact">
+  <div class="contact-wrap">
+
+    <div class="contact-left">
+      <p class="contact-tag">// open_to_work</p>
+      <h2 class="contact-title">Let's <span>Connect</span> & Build.</h2>
+      <p class="contact-sub">Job, internship, freelance — send me an offer. I reply fast.</p>
+      <div class="c-info">
+        <span class="c-label">EMAIL</span>
+        <a href="mailto:ankitgangwarwork@gmail.com">ankitgangwarwork@gmail.com</a>
+      </div>
+      <div class="c-info">
+        <span class="c-label">LOCATION</span>
+        <span>Bareilly, UP · Remote OK</span>
+      </div>
+      <div class="c-info">
+        <span class="c-label">STATUS</span>
+        <div class="c-status"><span class="c-dot"></span> Actively Looking</div>
+      </div>
+    </div>
+
+    <div class="c-card">
+      <input type="hidden" id="opp_type" value="Job"/>
+      <span class="c-label">OPPORTUNITY TYPE</span>
+      <div class="c-pills">
+        <button class="c-pill on" data-val="Job">Full-time Job</button>
+        <button class="c-pill" data-val="Internship">Internship</button>
+        <button class="c-pill" data-val="Freelance">Freelance</button>
+        <button class="c-pill" data-val="Collaboration">Collaboration</button>
+      </div>
+      <div class="c-row2">
+        <div class="c-field"><label>Your Name</label><input id="c_name" type="text" placeholder="Rahul Sharma"/></div>
+        <div class="c-field"><label>Company</label><input id="c_company" type="text" placeholder="Acme Inc."/></div>
+      </div>
+      <div class="c-field"><label>Email</label><input id="c_email" type="email" placeholder="hr@company.com"/></div>
+      <div class="c-field"><label>Role</label><input id="c_role" type="text" placeholder="Frontend Dev Intern"/></div>
+      <div class="c-field"><label>Message</label><textarea id="c_msg" placeholder="Tech stack, stipend, timeline..."></textarea></div>
+      <button class="c-btn" id="c_btn" onclick="sendContactForm()">
+        <span id="c_btntxt">Send Message</span>
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+      </button>
+    </div>
+
+  </div>
+</section>
+<div class="c-toast" id="c_toast"></div> 
+</footer>
+
+<script src="portfolio.js"></script>
+<img src="track.php?page=home" width="1" height="1" style="display:none;"/>
+<!-- <p class="footer-copy">© 2026 Ankit Gangwar · All Rights Reserved</p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ankit-gangwar-969457295" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/ankitgangwarwork-jpg" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:ankitgangwarwork@gmail.com"><i class="fas fa-envelope"></i></a> -->
+</body>
+</html>
